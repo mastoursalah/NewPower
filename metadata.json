@@ -1,0 +1,6 @@
+{
+  "name": "NEW POWER — Salle de Sport & Fitness à Casablanca",
+  "description": "Site officiel de NEW POWER, club de sport et fitness premium à Casablanca : musculation, cardio, coaching personnalisé et abonnements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
